@@ -1,0 +1,58 @@
+name: smart_cart
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.1
+  google_mlkit_text_recognition: ^0.12.0
+  path: ^1.8.3
+  shared_preferences: ^2.3.1
+  url_launcher: ^6.3.0
+  http: ^1.2.0
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: ture
+  image_path: "assets/images/App_icon.png"
+  min_sdk_android: 21
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/placeholder.jpg
+    - assets/images/smartcart_logo.png
+    - assets/images/banner.jpg
+    - assets/categories/cosmetics.jpg
+    - assets/categories/headphones.jpg
+    - assets/categories/home_appliances.jpg
+    - assets/categories/laptop.jpg
+    - assets/categories/mobile.jpg
+    - assets/categories/smartwatch.jpg
+    - assets/categories/toys.jpg
+    - assets/categories/tv.jpg
+    - assets/categories/fashion.jpg
+    - assets/categories/groceries.jpg
+    - assets/platforms/amazon.png
+    - assets/platforms/croma.png
+    - assets/platforms/flipkart.png
+    - assets/platforms/nykaa.png
+    - assets/platforms/reliancedigital.png
+    - assets/platforms/vijaysales.png
+    - assets/platforms/bigbasket.png
+    - assets/platforms/snapdeal.png
